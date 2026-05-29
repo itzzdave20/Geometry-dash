@@ -1,0 +1,19 @@
+{
+  "name": "Geometric Dash",
+  "short_name": "Geo Dash",
+  "description": "A tap-to-jump geometric runner built for iOS Safari and installable as a web app.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#080914",
+  "theme_color": "#080914",
+  "icons": [
+    {
+      "src": "assets/AppIcon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

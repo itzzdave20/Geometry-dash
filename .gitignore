@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Build outputs
+build/
+dist/
+*.xcodeproj/
+*-ios/
+*.ipa
+*.xcarchive
+
+# Local user data
+users.json
+highscore.txt

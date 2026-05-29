@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+    <meta name="theme-color" content="#080914">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Geo Dash">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Geometric Dash</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/AppIcon-1024.png">
+    <link rel="icon" href="assets/AppIcon-1024.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <canvas id="game" aria-label="Geometric Dash game"></canvas>
+      <div class="hud">
+        <div>
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">Best</span>
+          <strong id="best">0</strong>
+        </div>
+        <button id="soundButton" type="button" aria-label="Toggle music">Music</button>
+      </div>
+      <section id="overlay" class="overlay">
+        <h1>Geometric Dash</h1>
+        <p id="message">Tap to start. Jump the spikes, catch boosts, and keep moving.</p>
+        <button id="playButton" type="button">Play</button>
+      </section>
+    </main>
+    <audio id="music" loop preload="auto">
+      <source src="Background.ogg" type="audio/ogg">
+      <source src="Background.mp3" type="audio/mpeg">
+    </audio>
+    <script src="game.js"></script>
+  </body>
+</html>
